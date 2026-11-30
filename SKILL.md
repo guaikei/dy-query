@@ -6,6 +6,11 @@ name: dy-query
 description: 抖音检索查询数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音检索查询数据｜关键词检索·查询参数·排序条件·结果字段"
+display_name_en: "Douyin Query"
+description_zh: "抖音公开数据只读检索查询：search-cli.js 按 --keyword 检索视频/图文，支持 --sort 综合/最多点赞/最新发布、--time 全部/一天/七天/半年、--duration 时长、--content 视频/图文与 --limit 数量组合；user-search-cli.js 按关键词搜用户/达人，post-cli.js 取博主作品与粉丝数据，detail-cli.js 取单条作品播放/点赞/文案，comment-cli.js 取评论，hot-cli.js 取实时热榜。返回 aweme_id、desc、create_time、digg_count、comment_count、play_count、share_count、author_nickname 等字段的结构化 JSON，stdout 纯 JSON、日志走 stderr；不登录、不发布、不点赞、不评论。按量单次最多 10000 条，包月视频搜索/用户搜索/作品 ≤30、评论 ≤50，超限返回 PLAN_LIMIT。适用于选题、对标账号、竞品监控、舆情、需求挖掘与公域获客。"
+description_en: "Read-only Douyin public data query: search-cli.js finds videos and image posts by --keyword with combinable --sort (comprehensive / most liked / newest), --time (all / 1 day / 7 days / 6 months), --duration, --content (video / image post) and --limit; user-search-cli.js searches users and creators by keyword; post-cli.js returns creator posts and follower stats; detail-cli.js returns single-post views, likes and caption; comment-cli.js returns comments; hot-cli.js returns real-time trending. Structured JSON with aweme_id, desc, create_time, digg_count, comment_count, play_count, share_count and author_nickname; stdout is pure JSON and logs go to stderr. No login, posting, liking or commenting. Pay-per-use up to 10000 rows per call; monthly plan limits video search, user search and posts to 30 and comments to 50, returning PLAN_LIMIT when exceeded. For topic selection, benchmark accounts, competitor monitoring, sentiment analysis, demand mining and public-lead acquisition."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
